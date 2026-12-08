@@ -170,3 +170,9 @@ Operacijski sistem Linux:
 Projektno delo:
 
 - Vprašanja in odgovori
+
+### 10. teden - torek, 8. 12. 2026
+
+Projektno delo:
+
+- Vprašanja in odgovori

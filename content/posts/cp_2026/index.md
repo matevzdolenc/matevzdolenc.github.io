@@ -157,6 +157,12 @@ Project work:
 
 ### 9. week, Dec 2 2026
 
+Project work:
+
+- Q&A
+
+### 10. week, Dec 9 2026
+
 Linux operating system:
 
 - [Distro Watch](http://distrowatch.com/) - list of Linux dicstibutions
