@@ -39,7 +39,7 @@ data: {
   labels: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15'],
   datasets: [{
     label: 'prisotnost na predavanjih',
-    data: [14, 12, 12, 4, 1, 12, , , , , , , , , ],
+    data: [14, 12, 12, 4, 1, 12, , 7, 7, 5, , , , , ],
   }],
 },
 options: {
@@ -172,6 +172,20 @@ Projektno delo:
 - Vprašanja in odgovori
 
 ### 10. teden - torek, 8. 12. 2026
+
+Projektno delo:
+
+- Vprašanja in odgovori
+
+### 11. teden - torek, 15. 12. 2026
+
+Spletno programiranje:
+
+- HTML, CSS, JavaScript
+- Izdelava prepostega spletnega programa za izračun ploščine kroga (rešitev: [krog-js.zip](/files/krog-js.zip)
+- Povezave: [Bootstrap](https://getbootstrap.com), [Foundation](https://get.foundation)
+
+JavaScript ogrodja: [Ember.js](https://emberjs.com), [Angular](https://angular.dev), [BACKBONE.JS](https://backbonejs.org)
 
 Projektno delo:
 

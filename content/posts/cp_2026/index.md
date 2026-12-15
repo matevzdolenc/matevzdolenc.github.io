@@ -39,7 +39,7 @@ data: {
   labels: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15'],
   datasets: [{
     label: 'attendance',
-    data: [4, 6, 5, 6, 5, 4, , , , , , , , , ],
+    data: [4, 6, 5, 6, 5, 4, , 4, 1, 5, , , , , ],
   }],
 },
 options: {
@@ -168,6 +168,12 @@ Linux operating system:
 - [Distro Watch](http://distrowatch.com/) - list of Linux dicstibutions
 - [Oracle VirtualBox](https://www.virtualbox.org) - virtualization environment
 - Linux distributions: [Ubuntu](https://ubuntu.com), [Fedora](http://fedoraproject.org), [Debian](https://www.debian.org)
+
+Project work:
+
+- Q&A
+
+### 11. week, Dec 16 2026
 
 Project work:
 
